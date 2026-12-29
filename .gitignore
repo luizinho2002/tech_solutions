@@ -1,0 +1,17 @@
+# Java / Maven
+backend/target/
+*.class
+*.jar
+*.war
+
+# IDEs / Editor
+.vscode/
+.idea/
+*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Variáveis sensíveis
+.env
